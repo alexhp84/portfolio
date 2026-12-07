@@ -429,8 +429,8 @@
                 if (btn) openDemoVideo(btn.dataset.video, btn.dataset.title);
             });
             try {
-                const response = await fetch(`https://api.github.com/users/${GITHUB_USERNAME}/repos?sort=updated&per_page=100`);
-                if (!response.ok) throw new Error('GitHub API request failed');
+                const response = await fetch('repos.json', { cache: 'no-cache' });
+                if (!response.ok) throw new Error('Could not load the local repository data');
 
                 const repos = await response.json();
                 container.innerHTML = '';
