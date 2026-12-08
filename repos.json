@@ -1,82 +1,82 @@
 [
   {
-    "name": "cnn-project",
-    "html_url": "https://github.com/alexhp84/cnn-project",
     "description": null,
-    "language": null,
     "fork": false,
-    "stargazers_count": 0
-  },
-  {
-    "name": "Eurovision",
-    "html_url": "https://github.com/alexhp84/Eurovision",
-    "description": null,
-    "language": null,
-    "fork": false,
-    "stargazers_count": 0
-  },
-  {
-    "name": "home_test_questions",
-    "html_url": "https://github.com/alexhp84/home_test_questions",
-    "description": null,
-    "language": null,
-    "fork": false,
-    "stargazers_count": 0
-  },
-  {
-    "name": "Library-Database-in-Python-",
-    "html_url": "https://github.com/alexhp84/Library-Database-in-Python-",
-    "description": null,
-    "language": null,
-    "fork": false,
-    "stargazers_count": 0
-  },
-  {
-    "name": "Loan-Site",
-    "html_url": "https://github.com/alexhp84/Loan-Site",
-    "description": null,
-    "language": null,
-    "fork": false,
-    "stargazers_count": 0
-  },
-  {
-    "name": "LotteryPicker---Israel",
-    "html_url": "https://github.com/alexhp84/LotteryPicker---Israel",
-    "description": null,
-    "language": null,
-    "fork": false,
-    "stargazers_count": 0
-  },
-  {
-    "name": "Models-Project",
-    "html_url": "https://github.com/alexhp84/Models-Project",
-    "description": null,
-    "language": null,
-    "fork": false,
-    "stargazers_count": 0
-  },
-  {
-    "name": "OOP-Design-Tasks",
     "html_url": "https://github.com/alexhp84/OOP-Design-Tasks",
-    "description": null,
-    "language": null,
-    "fork": false,
+    "language": "Python",
+    "name": "OOP-Design-Tasks",
     "stargazers_count": 0
   },
   {
-    "name": "portfolio",
+    "description": "Personal portfolio website showcasing technical projects and experience.",
+    "fork": false,
     "html_url": "https://github.com/alexhp84/portfolio",
-    "description": null,
-    "language": null,
-    "fork": false,
+    "language": "CSS",
+    "name": "portfolio",
     "stargazers_count": 0
   },
   {
-    "name": "tic-tac-toe---ui",
-    "html_url": "https://github.com/alexhp84/tic-tac-toe---ui",
     "description": null,
-    "language": null,
     "fork": false,
+    "html_url": "https://github.com/alexhp84/cnn-project",
+    "language": "Jupyter Notebook",
+    "name": "cnn-project",
+    "stargazers_count": 0
+  },
+  {
+    "description": "The two questions on Decision Trees and PCA ",
+    "fork": false,
+    "html_url": "https://github.com/alexhp84/home_test_questions",
+    "language": "Jupyter Notebook",
+    "name": "home_test_questions",
+    "stargazers_count": 0
+  },
+  {
+    "description": "Python program that generates number selections for the Israeli lottery.",
+    "fork": false,
+    "html_url": "https://github.com/alexhp84/LotteryPicker---Israel",
+    "language": "CSS",
+    "name": "LotteryPicker---Israel",
+    "stargazers_count": 0
+  },
+  {
+    "description": "A Flask web dashboard for exploring Eurovision winners and song metadata with SQLite, including searchable entries, country and language filters, song lengths, and performance details.",
+    "fork": false,
+    "html_url": "https://github.com/alexhp84/Eurovision",
+    "language": "Python",
+    "name": "Eurovision",
+    "stargazers_count": 0
+  },
+  {
+    "description": "Python library-management application demonstrating modular application logic and SQL database integration.",
+    "fork": false,
+    "html_url": "https://github.com/alexhp84/Library-Database-in-Python-",
+    "language": "Python",
+    "name": "Library-Database-in-Python-",
+    "stargazers_count": 0
+  },
+  {
+    "description": "Hitchhiker's Guide to the Galaxy-themed Pygame tic-tac-toe game with Marvin AI, persistent session scores, and cross-platform builds.",
+    "fork": false,
+    "html_url": "https://github.com/alexhp84/tic-tac-toe---ui",
+    "language": "Python",
+    "name": "tic-tac-toe---ui",
+    "stargazers_count": 0
+  },
+  {
+    "description": "Interactive K-Means data segmentation with a Streamlit UI, cluster analysis, and LLM-generated segment descriptions.",
+    "fork": false,
+    "html_url": "https://github.com/alexhp84/Models-Project",
+    "language": "Python",
+    "name": "Models-Project",
+    "stargazers_count": 0
+  },
+  {
+    "description": "Flask-based loan approval prediction application using an SVC model, REST API, model evaluation, and retraining.",
+    "fork": false,
+    "html_url": "https://github.com/alexhp84/Loan-Site",
+    "language": "HTML",
+    "name": "Loan-Site",
     "stargazers_count": 0
   }
 ]
