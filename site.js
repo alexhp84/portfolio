@@ -429,8 +429,8 @@
                 if (btn) openDemoVideo(btn.dataset.video, btn.dataset.title);
             });
             try {
-                const response = await fetch('repos.json', { cache: 'no-cache' });
-                if (!response.ok) throw new Error('Could not load the local repository data');
+                const response = await fetch(`https://api.github.com/users/${GITHUB_USERNAME}/repos?sort=updated&per_page=100`);
+                if (!response.ok) throw new Error('GitHub API request failed');
 
                 const repos = await response.json();
                 container.innerHTML = '';
@@ -475,12 +475,13 @@
                     const videoUrl = DEMO_VIDEOS[repoKey];
                     const actions = [];
                     if (demoUrl) actions.push(`<a class="repo-action repo-action-live" href="${esc(demoUrl)}" target="_blank" rel="noopener">${esc(liveDemoLabel)}</a>`);
+                    actions.push(`<a class="repo-action" href="${esc(repo.html_url)}" target="_blank" rel="noopener">View source ↗</a>`);
                     if (downloads) actions.push(`<details class="repo-download"><summary class="repo-action repo-action-live" data-i18n="downloadGameLabel">${esc(copy.downloadGameLabel)}</summary><div class="repo-download-menu">${downloads.map(([label, url]) => `<a href="${esc(url)}" rel="noopener">${esc(label)}</a>`).join('')}</div></details>`);
                     if (videoUrl) actions.push(`<button type="button" class="repo-action" hidden data-video="${esc(videoUrl)}" data-title="${esc(repo.name)}" data-i18n="watchDemoLabel">${esc(copy.watchDemoLabel)}</button>`);
 
                     card.innerHTML = `
                         <div>
-                            <a class="repo-name" href="${esc(repo.html_url)}" target="_blank" rel="noopener">${esc(displayName)}</a>
+                            <a class="repo-name" href="${esc(demoUrl || repo.html_url)}" target="_blank" rel="noopener">${esc(displayName)}</a>
                             <p class="repo-desc">${esc(description)}</p>
                             ${actions.length ? `<div class="repo-actions">${actions.join('')}</div>` : ''}
                         </div>
