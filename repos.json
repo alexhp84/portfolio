@@ -24,14 +24,6 @@
     "stargazers_count": 0
   },
   {
-    "description": "The two questions on Decision Trees and PCA ",
-    "fork": false,
-    "html_url": "https://github.com/alexhp84/home_test_questions",
-    "language": "Jupyter Notebook",
-    "name": "home_test_questions",
-    "stargazers_count": 0
-  },
-  {
     "description": "Python program that generates number selections for the Israeli lottery.",
     "fork": false,
     "html_url": "https://github.com/alexhp84/LotteryPicker---Israel",
@@ -45,22 +37,6 @@
     "html_url": "https://github.com/alexhp84/Eurovision",
     "language": "Python",
     "name": "Eurovision",
-    "stargazers_count": 0
-  },
-  {
-    "description": "Python library-management application demonstrating modular application logic and SQL database integration.",
-    "fork": false,
-    "html_url": "https://github.com/alexhp84/Library-Database-in-Python-",
-    "language": "Python",
-    "name": "Library-Database-in-Python-",
-    "stargazers_count": 0
-  },
-  {
-    "description": "Hitchhiker's Guide to the Galaxy-themed Pygame tic-tac-toe game with Marvin AI, persistent session scores, and cross-platform builds.",
-    "fork": false,
-    "html_url": "https://github.com/alexhp84/tic-tac-toe---ui",
-    "language": "Python",
-    "name": "tic-tac-toe---ui",
     "stargazers_count": 0
   },
   {
